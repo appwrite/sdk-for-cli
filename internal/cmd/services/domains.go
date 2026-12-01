@@ -162,7 +162,7 @@ func newDomainsCreateCommand() *cobra.Command {
 
 	cmd := &cobra.Command{
 		Use:   "create",
-		Short: "Create a new domain. Before creating a domain, you need to ensure that your DNS provider is properly configured. After creating the domain, you can use the verification endpoint to check if the domain is ready to be used.",
+		Short: "Create a new domain. Before creating a domain, you need to ensure that your DNS provider is properly configured. After creating the domain, you can use the verification endpoint to check if the domain is ready to be used.\n\nIf another organization already holds the domain, prove that you control its DNS by adding a TXT record at `_appwrite.<domain>` with the value `domain:<teamId>`, then create the domain again: it moves to your organization, and the other organization's domain and its DNS records are deleted. Until the record is found, the request fails with `domain_claim_required`, whose message names the record to add. A domain registered through Appwrite by another organization cannot be claimed this way.",
 		Args:  app.NoArgs,
 		RunE: func(cmd *cobra.Command, args []string) error {
 			client, err := app.ClientForConsole()
