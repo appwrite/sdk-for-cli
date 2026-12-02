@@ -64,7 +64,7 @@ npm install -g appwrite-cli
 appwrite -v
 ```
 
-This prints the installed version, for example `28.18.1`.
+This prints the installed version, for example `28.19.0`.
 
 ## Shell completion
 
