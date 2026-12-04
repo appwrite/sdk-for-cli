@@ -1,5 +1,10 @@
 # Change Log
 
+## 29.0.0
+
+* Breaking: Replaced `--user-id` with `--token-id` on `account create-session` and `account update-recovery-otp`
+* Updated: Token creation docs no longer say the response reveals an existing account's ID
+
 ## 28.19.0
 
 * Added: `zero --name` names the new project; without it the project is called "Zero project"
