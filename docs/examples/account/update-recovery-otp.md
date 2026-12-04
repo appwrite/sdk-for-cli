@@ -1,6 +1,6 @@
 ```bash
 appwrite account update-recovery-otp \
-    --user-id '<USER_ID>' \
+    --token-id '<TOKEN_ID>' \
     --secret '<SECRET>' \
     --password password
 ```
