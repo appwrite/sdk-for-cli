@@ -1,5 +1,5 @@
 ```bash
 appwrite account create-session \
-    --user-id '<USER_ID>' \
+    --token-id '<TOKEN_ID>' \
     --secret '<SECRET>'
 ```
